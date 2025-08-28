@@ -45,11 +45,6 @@
 			path = xyz;
 			sourceTree = "<group>";
 		};
-		1DBE2FD42DB9F6D80007B6F7 /* xyzTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = xyzTests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,7 +71,6 @@
 			children = (
 				1DBE2FBB2DB9F6D60007B6F7 /* xyz */,
 				1DBE2FBC2DB9F6D60007B6F7 /* Packages */,
-				1DBE2FD42DB9F6D80007B6F7 /* xyzTests */,
 				1DBE2FBA2DB9F6D60007B6F7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -136,9 +130,6 @@
 			);
 			dependencies = (
 				1DBE2FD32DB9F6D80007B6F7 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				1DBE2FD42DB9F6D80007B6F7 /* xyzTests */,
 			);
 			name = xyzTests;
 			packageProductDependencies = (
